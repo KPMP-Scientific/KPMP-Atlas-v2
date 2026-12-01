@@ -3,7 +3,7 @@ library(leiden)
 library(data.table)
 ## single cell data . The object can be downloaded from CZI https://cellxgene.cziscience.com/collections
 kpmp = readRDS("./KPMP_PREMIERE_SC.RDS")
-tcells = subset(kpmp, cells = row.names(kpmp@meta.data)[kpmp$subclass.level.l1 %in% 'Myeloid'])
+tcells = subset(kpmp, cells = row.names(kpmp@meta.data)[kpmp$subclass.level.l1 %in% 'Lymphoid'])
 tdata = tcells[['RNA']]$counts
 tcellmeta = tcells@meta.data
 sctb = CreateSeuratObject(tdata, min.cells = 3)
