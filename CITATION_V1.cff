@@ -1,0 +1,90 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article (preferred-citation) and this software archive."
+title: "KPMP-Atlas-v2: Code for \"Cellular and spatial drivers of unresolved injury in the human kidney\""
+type: software
+version: v1.0.0
+license: MIT
+repository-code: "https://github.com/KPMP-Scientific/KPMP-Atlas-v2"
+abstract: >-
+  Code used for data analysis and to reproduce the figures for the Kidney
+  Precision Medicine Project (KPMP) Human Kidney Atlas v2 (HKAv2) publication.
+keywords:
+  - kidney
+  - human kidney atlas
+  - Kidney Precision Medicine Project
+  - KPMP
+  - The Human BioMolecular Atlas Program
+  - HuBMAP
+  - acute kidney injury
+  - chronic kidney disease
+  - kidney repair
+  - cell states
+  - single-cell RNA sequencing
+  - single-nucleus RNA sequencing
+  - single-nucleus multiome
+  - spatial transcriptomics
+  - ligand-receptor interactions
+  - pathway analysis
+authors:
+  - family-names: Lake
+    given-names: Blue B.
+    orcid: "https://orcid.org/0000-0002-8637-9044"
+    affiliation: "Altos Labs San Diego Institute of Science, San Diego, CA, USA"
+  - family-names: Melo Ferreira
+    given-names: Ricardo
+    orcid: "https://orcid.org/0000-0003-2063-9744"
+    affiliation: "Department of Medicine, Indiana University School of Medicine, Indianapolis, IN, USA"
+  - family-names: Hansen
+    given-names: Jens
+    orcid: "https://orcid.org/0000-0002-1362-6534"
+    affiliation: "Department of Pharmacological Sciences and Mount Sinai Institute for Systems Biomedicine, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+  - family-names: Menon
+    given-names: Rajasree
+    orcid: "https://orcid.org/0000-0001-6280-9639"
+    affiliation: "Department of Computational Medicine and Bioinformatics, University of Michigan, Ann Arbor, MI, USA"
+  - family-names: Reinert
+    given-names: Stephanie
+    orcid: "https://orcid.org/0009-0001-7871-0999"
+    affiliation: "Division of Nephrology, Department of Medicine, Washington University School of Medicine, St. Louis, MO, USA"
+  - family-names: Basta
+    given-names: Jeannine
+    orcid: "https://orcid.org/0000-0002-4665-5729"
+    affiliation: "Division of Nephrology, Department of Medicine, Washington University School of Medicine, St. Louis, MO, USA"
+  - family-names: Fallegger
+    given-names: Robin
+    orcid: "https://orcid.org/0000-0003-3264-6028"
+    affiliation: "Institute for Computational Biomedicine, Heidelberg University and Heidelberg University Hospital, Heidelberg, Germany"
+  - family-names: Lagwankar
+    given-names: Asmita K.
+    orcid: "https://orcid.org/0009-0008-5705-6490"
+    affiliation: "Division of Nephrology, Department of Medicine, Washington University School of Medicine, St. Louis, MO, USA"
+  - family-names: Chen
+    given-names: Xi
+    orcid: "https://orcid.org/0000-0002-3782-9029"
+    affiliation: "Center for Computational Biology, Flatiron Institute, Simons Foundation, New York, NY, USA; Lewis-Sigler Institute for Integrative Genomics, Princeton University, Princeton, NJ, USA"
+  - family-names: Lucarelli
+    given-names: Nicholas
+    orcid: "https://orcid.org/0000-0002-5454-7074"
+    affiliation: "Department of Medicine-Nephrology and Intelligent Critical Care Center, University of Florida, Gainesville, FL, USA"
+  - family-names: Gisch
+    given-names: Debora L.
+    orcid: "https://orcid.org/0000-0001-9087-4585"
+    affiliation: "Department of Medicine, Indiana University School of Medicine, Indianapolis, IN, USA"
+preferred-citation:
+  type: article
+  title: "Cellular and spatial drivers of unresolved injury in the human kidney"
+  journal: "bioRxiv"
+  doi: "10.1101/2025.09.26.678707"
+  year: 2025
+  authors:
+    - family-names: Lake
+      given-names: Blue B.
+    - family-names: Melo Ferreira
+      given-names: Ricardo
+    - family-names: Hansen
+      given-names: Jens
+    - family-names: Menon
+      given-names: Rajasree
+    - family-names: Reinert
+      given-names: Stephanie
+    - name: "Kidney Precision Medicine Project"

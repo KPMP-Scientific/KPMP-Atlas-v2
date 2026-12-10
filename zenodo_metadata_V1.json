@@ -1,0 +1,103 @@
+{
+  "title": "KPMP-Atlas-v2: Code for \"Cellular and spatial drivers of unresolved injury in the human kidney\"",
+  "upload_type": "software",
+  "description": "<p>Code used for data analysis and to reproduce the figures for the Kidney Precision Medicine Project (KPMP) Human Kidney Atlas v2 (HKAv2) publication, \"Cellular and spatial drivers of unresolved injury in the human kidney.\"</p><p>The repository is organized by analysis module: single-cell RNA sequencing (single_cell), single-nucleus RNA sequencing (single_nucleus), multiome (multiome), single-nucleus ligand-receptor analysis (snLR), spatial transcriptomics (spatial), pathway analysis (pathways), and supporting scripts (misc).</p><p>Data and interactive viewers are available at https://doi.org/10.48698/16dd-vj20 and on CELLxGENE.</p>",
+  "creators": [
+    {
+      "name": "Lake, Blue B.",
+      "orcid": "0000-0002-8637-9044",
+      "affiliation": "Altos Labs San Diego Institute of Science, San Diego, CA, USA"
+    },
+    {
+      "name": "Melo Ferreira, Ricardo",
+      "orcid": "0000-0003-2063-9744",
+      "affiliation": "Department of Medicine, Indiana University School of Medicine, Indianapolis, IN, USA"
+    },
+    {
+      "name": "Hansen, Jens",
+      "orcid": "0000-0002-1362-6534",
+      "affiliation": "Department of Pharmacological Sciences and Mount Sinai Institute for Systems Biomedicine, Icahn School of Medicine at Mount Sinai, New York, NY, USA"
+    },
+    {
+      "name": "Menon, Rajasree",
+      "orcid": "0000-0001-6280-9639",
+      "affiliation": "Department of Computational Medicine and Bioinformatics, University of Michigan, Ann Arbor, MI, USA"
+    },
+    {
+      "name": "Reinert, Stephanie",
+      "orcid": "0009-0001-7871-0999",
+      "affiliation": "Division of Nephrology, Department of Medicine, Washington University School of Medicine, St. Louis, MO, USA"
+    },
+    {
+      "name": "Basta, Jeannine",
+      "orcid": "0000-0002-4665-5729",
+      "affiliation": "Division of Nephrology, Department of Medicine, Washington University School of Medicine, St. Louis, MO, USA"
+    },
+    {
+      "name": "Fallegger, Robin",
+      "orcid": "0000-0003-3264-6028",
+      "affiliation": "Institute for Computational Biomedicine, Heidelberg University and Heidelberg University Hospital, Heidelberg, Germany"
+    },
+    {
+      "name": "Lagwankar, Asmita K.",
+      "orcid": "0009-0008-5705-6490",
+      "affiliation": "Division of Nephrology, Department of Medicine, Washington University School of Medicine, St. Louis, MO, USA"
+    },
+    {
+      "name": "Chen, Xi",
+      "orcid": "0000-0002-3782-9029",
+      "affiliation": "Center for Computational Biology, Flatiron Institute, Simons Foundation, New York, NY, USA; Lewis-Sigler Institute for Integrative Genomics, Princeton University, Princeton, NJ, USA"
+    },
+    {
+      "name": "Lucarelli, Nicholas",
+      "orcid": "0000-0002-5454-7074",
+      "affiliation": "Department of Medicine-Nephrology and Intelligent Critical Care Center, University of Florida, Gainesville, FL, USA"
+    },
+    {
+      "name": "Gisch, Debora L.",
+      "orcid": "0000-0001-9087-4585",
+      "affiliation": "Department of Medicine, Indiana University School of Medicine, Indianapolis, IN, USA"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "kidney",
+    "human kidney atlas",
+    "Kidney Precision Medicine Project",
+    "KPMP",
+    "The Human BioMolecular Atlas Program",
+    "HuBMAP",
+    "acute kidney injury",
+    "chronic kidney disease",
+    "kidney repair",
+    "cell states",
+    "single-cell RNA sequencing",
+    "single-nucleus RNA sequencing",
+    "single-nucleus multiome",
+    "spatial transcriptomics",
+    "ligand-receptor interactions",
+    "pathway analysis"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1101/2025.09.26.678707",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.48698/16dd-vj20",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://cellxgene.cziscience.com/collections/9c9d04c4-8899-417f-bb6f-6107dcadf14f",
+      "relation": "references",
+      "scheme": "url",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "Funding: The Kidney Precision Medicine Project (KPMP) is supported by the National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Full grant listing is provided in the Funding section of the associated publication."
+}
