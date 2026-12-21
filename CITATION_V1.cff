@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the associated article (preferred-citation) and this software archive."
 title: "KPMP-Atlas-v2: Code for \"Cellular and spatial drivers of unresolved injury in the human kidney\""
 type: software
-version: v1.0.1
+version: v1.0.2
 license: MIT
 repository-code: "https://github.com/KPMP-Scientific/KPMP-Atlas-v2"
 abstract: >-
